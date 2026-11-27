@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Bump N Beyond Admin",
+  "short_name": "BNB Admin",
+  "description": "Bump N Beyond Physio Admin Portal",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8ef",
+  "theme_color": "#123b35",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b2928"/><stop offset="1" stop-color="#1b554a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0c2"/><stop offset=".5" stop-color="#d6b56e"/><stop offset="1" stop-color="#8e6b32"/></linearGradient>
+<linearGradient id="drop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9a9e"/><stop offset=".45" stop-color="#cf405b"/><stop offset="1" stop-color="#791e3b"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="18" y="18" width="476" height="476" rx="98" fill="none" stroke="url(#gold)" stroke-width="8"/>
+<circle cx="256" cy="211" r="133" fill="none" stroke="#83cfc0" stroke-opacity=".35" stroke-width="3"/>
+<circle cx="256" cy="211" r="108" fill="none" stroke="#d8c18c" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 12"/>
+<path d="M256 92 C231 139 170 199 170 251a86 86 0 0 0 172 0c0-52-61-112-86-159Z" fill="url(#drop)" stroke="#ffd4d0" stroke-width="5"/>
+<path d="M211 251c8-28 25-47 45-69" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="13" stroke-linecap="round"/>
+<path d="M92 302h85l22-28 27 55 27-76 26 49h141" fill="none" stroke="#75e4d0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="402" fill="url(#gold)" font-family="Georgia,serif" font-size="43" font-weight="bold" text-anchor="middle" letter-spacing="3">BNB</text>
+<text x="256" y="441" fill="#bce8dc" font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" letter-spacing="4">ADMIN</text>
+</svg>
